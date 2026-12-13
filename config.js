@@ -6,7 +6,7 @@ window.LINK_CONFIG = {
 
   domains: {
     "www.www.gg88uc.com": "https://gg8847.com/?id=616150740",
-    "www.www.gg88quocte.com": "https://t10l2",
+    "www.www.gg88quocte.com": "https://0ygip.20137290.com/register.html",
     "www.www.gg88xr.net": "https://gg8845.com/?id=929625232",
     "www.gg88xr.net": "https://gg8845.com/?id=929625232",
     "gg88xr.net": "https://gg8845.com/?id=929625232",
@@ -150,7 +150,7 @@ window.LINK_CONFIG = {
     "www.tiktoka.xyz": "https://gg8817.com/?id=713457185",
     "tiktoka.xyz": "https://gg8817.com/?id=713457185",
     "www.gg88sing.org": "https://www.gg8850.com/?id=516705134",
-    "www.gg88quocte.com": "https://t10l2",
+    "www.gg88quocte.com": "https://0ygip.20137290.com/register.html",
     "www.gg88qte.com": "https://gg8845.com/?id=206773986",
     "www.gg88h.xyz": "https://gg8858.com/?id=498384222",
     "gg88h.xyz": "https://gg8858.com/?id=498384222",
@@ -190,7 +190,7 @@ window.LINK_CONFIG = {
     "gg88z.link": "https://gg8832.com/?id=959420310",
     "gg88bet.uk": "https://www.gg8850.com/?id=532307045",
     "gg88qte.com": "https://gg8845.com/?id=206773986",
-    "gg88quocte.com": "https://t10l2",
+    "gg88quocte.com": "https://0ygip.20137290.com/register.html",
     "gg88sing.org": "https://www.gg8850.com/?id=516705134",
   },
 };
